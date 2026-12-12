@@ -53,5 +53,10 @@
         "fix": ["https://pixeldrain.com/u/YXYEeKoa"],
         "name": "Atomfall.zip",
         "manifests": ["https://files.catbox.moe/gdylf0.zip"]
-    }
+    },
+	"271590": {
+		"fix": ["https://files.catbox.moe/gg2rah.zip"],
+		"name": "GTA 5 Fix.zip",
+		"manifests": ["https://files.catbox.moe/zcwa3a.zip"]
+	}
 }
