@@ -58,5 +58,10 @@
 		"fix": ["https://files.catbox.moe/gg2rah.zip"],
 		"name": "GTA 5 Fix.zip",
 		"manifests": ["https://files.catbox.moe/zcwa3a.zip"]
+	},
+	"4115450": {
+		"fix": ["https://pixeldrain.com/u/8nYsoTV7"],
+		"name": "PBZ Fix.rar",
+		"manifests": ["https://files.catbox.moe/wn3qlb.zip"]
 	}
 }
